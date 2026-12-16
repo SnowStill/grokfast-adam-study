@@ -1,0 +1,12 @@
+/grokfast/
+/h1-results/
+/study-data/
+__pycache__/
+*.pyc
+*.pt
+*.log
+.venv*/
+venv/
+.idea/
+.env*
+.js2.conf
